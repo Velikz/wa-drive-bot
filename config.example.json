@@ -1,0 +1,11 @@
+{
+  "groupId": "",
+  "groupName": "",
+  "driveFolderName": "Foto Grup WhatsApp",
+  "monthlySubfolders": true,
+  "includeImageDocuments": true,
+  "skipViewOnce": true,
+  "skipDuplicateImages": true,
+  "maxMessageAgeHours": 72,
+  "maxUploadAttempts": 20
+}
